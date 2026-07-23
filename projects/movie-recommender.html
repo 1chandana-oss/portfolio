@@ -1,0 +1,323 @@
+<!-- ==========================================
+     CASE STUDY : MOVIE RECOMMENDATION SYSTEM
+========================================== -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>movie-recommendation</title>
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <!-- OR -->
+    <!-- <link rel="stylesheet" href="../css/style.css"> -->
+
+</head>
+
+<body>
+
+<section class="case-study wrap">
+
+  <!-- Hero -->
+
+  <div class="case-hero">
+
+    <h1>Movie Recommendation System</h1>
+
+    <p>
+      Developed a hybrid movie recommendation system that combines collaborative
+      filtering and content-based filtering to deliver personalized movie
+      recommendations using user ratings and movie metadata.
+    </p>
+
+    <img src="../assets/projects/movie-recommendation/hero.png"
+class="hero-image"
+         alt="Movie Recommendation System">
+
+  </div>
+
+  <!-- Overview -->
+
+  <div class="case-section">
+
+    <h2>Project Overview</h2>
+
+    <p>
+      With thousands of movies available on streaming platforms, users often
+      struggle to discover relevant content. This project builds a hybrid
+      recommendation engine that understands both user preferences and movie
+      similarity to generate personalized recommendations.
+    </p>
+
+  </div>
+
+  <!-- Business Problem -->
+
+  <div class="case-section">
+
+    <h2>Business Problem</h2>
+
+    <p>
+      Streaming platforms need recommendation systems that improve user
+      engagement by suggesting relevant movies while reducing search time.
+    </p>
+
+    <ul>
+
+      <li>Recommend movies based on viewing preferences.</li>
+
+      <li>Handle users with limited rating history.</li>
+
+      <li>Improve recommendation quality using hybrid methods.</li>
+
+      <li>Leverage movie metadata and user ratings together.</li>
+
+    </ul>
+
+  </div>
+
+  <!-- Objectives -->
+
+  <div class="case-section">
+
+    <h2>Objectives</h2>
+
+    <ul>
+
+      <li>Build a hybrid recommendation engine.</li>
+
+      <li>Analyze user ratings and movie metadata.</li>
+
+      <li>Generate personalized movie suggestions.</li>
+
+      <li>Evaluate recommendation performance.</li>
+
+      <li>Deploy recommendations through an API.</li>
+
+    </ul>
+
+  </div>
+
+  <!-- Dataset -->
+
+  <div class="case-section">
+
+    <h2>Dataset</h2>
+
+    <table class="case-table">
+
+      <tr>
+        <th>Dataset</th>
+        <td>Netflix Prize Dataset</td>
+      </tr>
+
+      <tr>
+        <th>Movies</th>
+        <td>87K+</td>
+      </tr>
+
+      <tr>
+        <th>User Ratings</th>
+        <td>32M+</td>
+      </tr>
+
+      <tr>
+        <th>Task</th>
+        <td>Hybrid Movie Recommendation</td>
+      </tr>
+
+    </table>
+
+  </div>
+
+  <!-- Tech Stack -->
+
+  <div class="case-section">
+
+    <h2>Tech Stack</h2>
+
+    <div class="tags">
+
+      <span>Python</span>
+
+      <span>Pandas</span>
+
+      <span>Scikit-learn</span>
+
+      <span>Surprise</span>
+
+      <span>TF-IDF</span>
+
+      <span>FastAPI</span>
+
+    </div>
+
+  </div>
+
+  <!-- Workflow -->
+
+  <div class="case-section">
+
+    <h2>Project Workflow</h2>
+
+<pre class="workflow">
+Movies & Ratings
+        │
+        ▼
+Data Cleaning
+        │
+        ▼
+Feature Engineering
+        │
+        ▼
+Content-Based Model
+        │
+        ▼
+Collaborative Filtering (SVD)
+        │
+        ▼
+Hybrid Ranking
+        │
+        ▼
+Personalized Recommendations
+</pre>
+
+  </div>
+
+  <!-- Screenshots -->
+
+  <div class="case-section">
+
+    <h2>Application Preview</h2>
+
+    <div class="gallery">
+
+<img src="../assets/projects/movie-recommendation/search-page.png">
+
+<img src="../assets/projects/movie-recommendation/recommendations.png">
+
+<img src="../assets/projects/movie-recommendation/recommendation-cards.png">
+
+</div>
+
+  </div>
+
+  <!-- Features -->
+
+  <div class="case-section">
+
+    <h2>Key Features</h2>
+
+    <ul>
+
+      <li>Hybrid recommendation engine.</li>
+
+      <li>Collaborative filtering using SVD.</li>
+
+      <li>Content-based filtering with TF-IDF.</li>
+
+      <li>Personalized recommendations.</li>
+
+      <li>REST API for recommendation requests.</li>
+
+    </ul>
+
+  </div>
+
+  <!-- Challenges -->
+
+  <div class="case-section">
+
+    <h2>Challenges</h2>
+
+    <ul>
+
+      <li>Handling millions of user ratings.</li>
+
+      <li>Combining collaborative and content-based models.</li>
+
+      <li>Optimizing recommendation quality.</li>
+
+      <li>Managing cold-start scenarios.</li>
+
+    </ul>
+
+  </div>
+
+  <!-- Results -->
+
+  <div class="case-section">
+
+    <h2>Results</h2>
+
+    <ul>
+
+      <li>Built a hybrid recommendation engine.</li>
+
+      <li>Achieved an RMSE of approximately <strong>0.918</strong> using the SVD model.</li>
+
+      <li>Delivered personalized movie recommendations.</li>
+
+      <li>Exposed recommendations through a FastAPI service.</li>
+
+    </ul>
+
+  </div>
+
+  <!-- Learnings -->
+
+  <div class="case-section">
+
+    <h2>Key Learnings</h2>
+
+    <ul>
+
+      <li>Recommendation Systems</li>
+
+      <li>Collaborative Filtering</li>
+
+      <li>Content-Based Filtering</li>
+
+      <li>Model Evaluation</li>
+
+      <li>API Deployment</li>
+
+    </ul>
+
+  </div>
+
+  <!-- Future -->
+
+  <div class="case-section">
+
+    <h2>Future Improvements</h2>
+
+    <ul>
+
+      <li>Deep learning-based recommenders.</li>
+
+      <li>Real-time recommendation updates.</li>
+
+      <li>User authentication and profiles.</li>
+
+      <li>Popularity and trending recommendations.</li>
+
+    </ul>
+
+  </div>
+
+  <!-- Links -->
+
+  <div class="case-links">
+
+    <a href="https://github.com/1chandana-oss/movie_recommendation-system">🔗 GitHub Repository</a>
+
+    <a href="#">🎬 Live Demo</a>
+
+  </div>
+
+</section>
+</body>
